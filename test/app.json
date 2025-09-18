@@ -1,0 +1,36 @@
+{
+  "id": "45278364-0395-435c-bf68-9c639a84dc8c",
+  "name": "Test Page script tester",
+  "publisher": "Evidi Core AS",
+  "version": "1.0.0.0",
+  "description": "Test Tool for Evidi Core Customization",
+  "brief": "Test Evidi Core Customization",
+  "privacyStatement": "https://www.evidi.com/eis/privacy-policy",
+  "EULA": "https://www.evidi.com/eis/end-user-license-agreement-eula-for-evidi-core-apps",
+  "help": "https://www.evidi.com/support",
+  "url": "https://www.evidi.com",
+  "contextSensitiveHelpUrl": "https://www.evidi.com/support", 
+  "applicationInsightsConnectionString": "",
+  "logo": "./Src/_Resources/Logo.png",
+  "screenshots": [],
+  "platform": "23.0.0.0",
+  "application": "23.0.0.0",
+  "dependencies": [ 
+    { 
+      "id": "5d86850b-0d76-4eca-bd7b-951ad998e997", 
+      "name": "Tests-TestLibraries", 
+      "publisher": "Microsoft", 
+      "version": "24.0.0.0"
+    }
+  ],
+  "idRanges": [
+    {"from": 97800, "to": 97899}
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true, 
+    "allowDownloadingSource": true, 
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "13.0",
+  "target": "Cloud"
+}

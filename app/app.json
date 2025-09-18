@@ -1,0 +1,34 @@
+{
+  "id": "7700a049-cdd1-4f91-bbaf-022f7f4f1151",
+  "name": "Page Script Tester",
+  "publisher": "Evidi Core AS",
+  "version": "1.0.0.0",
+  "brief": "Page Script Tester",
+  "description": "This is an app based on the Evidi Core extension framework.\\© Evidi Core AS, 2023",
+  "privacyStatement": "https://www.evidi.com/eis/privacy-policy",
+  "EULA": "https://www.evidi.com/eis/end-user-license-agreement-eula-for-evidi-core-apps",
+  "help": "https://www.evidi.com/support",
+  "url": "https://www.evidi.com",
+  "contextSensitiveHelpUrl": "https://www.evidi.com/support", 
+  "logo": "./Src/_Resources/Logo.png",
+  "screenshots": [],
+  "application": "24.0.0.0",
+  "platform": "24.0.0.0",
+  "dependencies": [     
+  ],
+  "idRanges": [
+    {
+      "from": 55000,
+      "to": 55200
+    }
+  ],
+  "resourceExposurePolicy" : {
+    "allowDebugging": true, 
+    "allowDownloadingSource": false, 
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "13.0",
+  "target": "Cloud",
+  "features": ["TranslationFile"],
+  "supportedLocales": ["en-US","nb-NO"]
+}

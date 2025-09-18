@@ -1,0 +1,168 @@
+name: Recording
+description: Test recording
+telemetryId: 269f4f1f-1769-44e8-8cb8-c1c0ae50d8a9
+start:
+  profile: BUSINESS MANAGER EVALUATION
+steps:
+  - type: navigate
+    target:
+      - page: Sales Order List
+    description: Navigate to Sales Orders
+  - type: page-shown
+    source:
+      page: Sales Order List
+    modal: false
+    runtimeId: bpy
+    description: Page <caption>Sales Orders</caption> was shown.
+  - type: invoke
+    target:
+      - page: Sales Order List
+        runtimeRef: bpy
+      - action: Control_New
+    invokeType: New
+    description: Invoke New on <caption>New</caption>
+  - type: page-shown
+    source:
+      page: Sales Order
+    modal: false
+    runtimeId: byk
+    description: Page <caption>New - Sales Order</caption> was shown.
+  - type: focus
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - field: Sell-to Customer No.
+    description: Focus <caption>Customer No.</caption>
+  - type: input
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - field: Sell-to Customer No.
+    value: "10000"
+    description: Input <value>10000</value> into <caption>Customer No.</caption>
+  - type: focus
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - field: Sell-to Customer Name
+    description: Focus <caption>Customer Name</caption>
+  - type: input
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - part: SalesLines
+      - page: Sales Order Subform
+      - repeater: Control1
+      - field: No.
+    value: ""
+    isFilterAsYouType: true
+    description: Input <value></value> into <caption>No.</caption>
+  - type: focus
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - part: SalesLines
+      - page: Sales Order Subform
+      - repeater: Control1
+      - field: No.
+    description: Focus <caption>No.</caption>
+  - type: page-shown
+    source:
+      page: lookup:No.
+    modal: false
+    runtimeId: b1it
+    description: Page <caption>Select</caption> was shown.
+  - type: invoke
+    target:
+      - page: lookup:No.
+        runtimeRef: b1it
+      - repeater: repeater
+    parameters:
+      AlwaysCommit: true
+    description: Invoke row on <caption>Item</caption>
+  - type: page-closed
+    source:
+      page: lookup:No.
+    runtimeId: b1it
+    description: Page <caption>Select</caption> was closed.
+  - type: input
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - part: SalesLines
+      - page: Sales Order Subform
+      - repeater: Control1
+      - field: Quantity
+    value: "1"
+    description: Input <value>1</value> into <caption>Quantity</caption>
+  - type: invoke
+    target:
+      - page: Sales Order
+        runtimeRef: byk
+      - action: Post
+    parameters: {}
+    description: Invoke <caption>Post...</caption>
+  - type: page-shown
+    source:
+      page: null
+      automationId: 8da61efd-0002-0003-0507-0b0d1113171d
+      caption: Choose
+    modal: true
+    runtimeId: b1ji
+    description: Page <caption>Choose</caption> was shown.
+  - type: invoke
+    target:
+      - page: null
+        automationId: 8da61efd-0002-0003-0507-0b0d1113171d
+        caption: Choose
+        runtimeRef: b1ji
+    invokeType: Ok
+    description: Invoke Ok on <caption>Choose</caption>
+  - type: page-closed
+    source:
+      page: null
+    runtimeId: b1ji
+    description: Page <caption>Choose</caption> was closed.
+  - type: page-shown
+    source:
+      page: null
+      automationId: 8da61efd-0002-0003-0507-0b0d1113171d
+      caption: Confirm
+    modal: true
+    runtimeId: b1jo
+    description: Page <caption>Confirm</caption> was shown.
+  - type: invoke
+    target:
+      - page: null
+        automationId: 8da61efd-0002-0003-0507-0b0d1113171d
+        caption: Confirm
+        runtimeRef: b1jo
+    invokeType: Yes
+    description: Invoke Yes on <caption>Confirm</caption>
+  - type: page-closed
+    source:
+      page: null
+    runtimeId: b1jo
+    description: Page <caption>Confirm</caption> was closed.
+  - type: page-closed
+    source:
+      page: Sales Order
+    runtimeId: byk
+    description: Page <caption>New - Sales Order - 101010 ∙ Adatum
+      Corporation</caption> was closed.
+  - type: page-shown
+    source:
+      page: Posted Sales Invoice
+    modal: false
+    runtimeId: b1jy
+    description: Page <caption>Posted Sales Invoice - 103218 ∙ Adatum
+      Corporation</caption> was shown.
+  - type: validate
+    target:
+      - page: Posted Sales Invoice
+        runtimeRef: b1jy
+      - field: Your Reference
+    operation: =
+    value: TEST 1234
+    description: Validate <caption>Your Reference</caption>
+      <operation>is</operation> <value>TEST 1234</value>

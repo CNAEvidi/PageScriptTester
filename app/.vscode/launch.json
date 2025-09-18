@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        { // test https://businesscentral.dynamics.com/b9306de4-5434-42b3-81a2-ec8605ceeab6/test"
+            "type": "al",
+            "request": "launch",
+            "name": "Saas configuration",
+            "tenant": "b9306de4-5434-42b3-81a2-ec8605ceeab6",
+            // "schemaUpdateMode":  "ForceSync", // BE CAREFUL when using this option.
+            // "startupObjectType": "Page",
+            // "startupObjectId": 21,
+            "breakOnError": true,
+            "launchBrowser": true,
+            "environmentType": "Sandbox",
+            "environmentName": "test"
+        }
+    ]
+}
